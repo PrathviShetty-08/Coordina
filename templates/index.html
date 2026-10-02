@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1"
+    >
+
+    <title>Co-ordina — Event Command Center</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/style.css"
+    >
+</head>
+
+<body>
+
+<!-- ======================================================
+     NAVIGATION
+====================================================== -->
+
+<header class="nav">
+
+    <a
+        class="brand"
+        href="#"
+    >
+        <span class="mark">C</span>
+
+        <span>
+            <b>Co-ordina</b>
+            <small>event operations, coordinated</small>
+        </span>
+    </a>
+
+    <div class="nav-right">
+        <span class="local-badge">
+            <i></i>
+            LOCAL AI
+        </span>
+
+        <span class="nav-label">
+            HACKTOBERFEST 2026
+        </span>
+    </div>
+
+</header>
+
+
+<main>
+
+<!-- ======================================================
+     HERO
+====================================================== -->
+
+<section class="hero">
+
+    <div class="hero-copy">
+
+        <p class="kicker">
+            BUILT FOR THE PERSON WHO COORDINATES EVERYTHING
+        </p>
+
+        <h1>
+            Turn event<br>
+            <em>chaos</em> into action.
+        </h1>
+
+        <p class="hero-description">
+            Paste the messages your team actually sends.
+            Co-ordina uses an open-weight AI model to extract
+            responsibilities, deadlines, people and availability —
+            then surfaces conflicts before they become problems.
+        </p>
+
+        <div class="hero-actions">
+
+            <a
+                href="#workspace"
+                class="btn dark"
+            >
+                Open workspace
+                <span>↓</span>
+            </a>
+
+            <a
+                href="#how"
+                class="text-link"
+            >
+                See how it works →
+            </a>
+
+        </div>
+
+        <div class="hero-proof">
+
+            <span>
+                <b>01</b>
+                Paste real messages
+            </span>
+
+            <span>
+                <b>02</b>
+                AI structures them
+            </span>
+
+            <span>
+                <b>03</b>
+                Rules catch conflicts
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <!-- HERO VISUAL -->
+
+    <div class="hero-art">
+
+        <div class="orbit o1"></div>
+        <div class="orbit o2"></div>
+
+        <div class="orbit-dot dot-one"></div>
+        <div class="orbit-dot dot-two"></div>
+        <div class="orbit-dot dot-three"></div>
+
+        <div class="core">
+
+            <span>✦</span>
+
+            <b>CO</b>
+
+            <small>
+                ORDINA
+            </small>
+
+        </div>
+
+
+        <div class="float-card fc1">
+
+            <span>
+                09:30
+            </span>
+
+            <b>
+                Registration
+            </b>
+
+            <small>
+                Rahul · assigned
+            </small>
+
+        </div>
+
+
+        <div class="float-card fc2">
+
+            <span>
+                ⚠ 01
+            </span>
+
+            <b>
+                Conflict found
+            </b>
+
+            <small>
+                Needs attention
+            </small>
+
+        </div>
+
+
+        <div class="float-card fc3">
+
+            <span>
+                AI
+            </span>
+
+            <b>
+                12 tasks found
+            </b>
+
+            <small>
+                Local inference
+            </small>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ======================================================
+     WORKSPACE
+====================================================== -->
+
+<section
+    id="workspace"
+    class="workspace"
+>
+
+    <!-- INPUT PANEL -->
+
+    <div class="input-card card">
+
+        <div class="card-top">
+
+            <div>
+
+                <span class="num">
+                    01 / INPUT
+                </span>
+
+                <h2>
+                    Drop in the chaos
+                </h2>
+
+            </div>
+
+            <button
+                id="sample"
+                class="ghost-btn"
+                type="button"
+            >
+                Load example
+            </button>
+
+        </div>
+
+
+        <p class="panel-description">
+            Paste WhatsApp messages, meeting notes,
+            team instructions or event planning conversations.
+        </p>
+
+
+        <div class="textarea-wrap">
+
+            <textarea
+                id="input"
+                placeholder="Paste your team's messages here…
+
+Example:
+Rahul will handle registration by 10 AM.
+Ananya, please get the projector before 2 PM.
+Kiran can only come after 3 PM.
+We need two volunteers for stage management tomorrow morning."
+            ></textarea>
+
+            <span class="textarea-label">
+                EVENT MESSAGES
+            </span>
+
+        </div>
+
+
+        <div class="input-bottom">
+
+            <span id="count">
+                0 characters
+            </span>
+
+            <button
+                id="analyze"
+                class="btn dark analyze-btn"
+                type="button"
+            >
+                <span>✦</span>
+                Organize with AI
+            </button>
+
+        </div>
+
+
+        <div class="privacy-note">
+
+            <span>⌁</span>
+
+            <p>
+                Your messages stay on this machine when
+                using local Ollama inference.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- RESULT PANEL -->
+
+    <div
+        id="result"
+        class="result card"
+    >
+
+        <div class="empty">
+
+            <div class="empty-mark">
+                ✦
+            </div>
+
+            <span class="empty-label">
+                WAITING FOR INPUT
+            </span>
+
+            <h2>
+                Your command center<br>
+                starts here.
+            </h2>
+
+            <p>
+                Analyze your team's messages and Co-ordina
+                will turn them into an actionable event plan.
+            </p>
+
+            <div class="empty-flow">
+
+                <span>MESSAGES</span>
+                <i>→</i>
+                <span>AI</span>
+                <i>→</i>
+                <span>ACTION</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ======================================================
+     SAVE EVENT
+====================================================== -->
+
+<section
+    id="save"
+    class="save card hidden"
+>
+
+    <div>
+
+        <p class="kicker">
+            03 / SAVE
+        </p>
+
+        <h2>
+            Keep this event plan.
+        </h2>
+
+        <p>
+            Save the reviewed task plan locally in SQLite.
+        </p>
+
+    </div>
+
+
+    <div class="save-controls">
+
+        <input
+            id="eventName"
+            type="text"
+            value="College TechFest"
+            placeholder="Event name"
+        >
+
+        <button
+            id="saveBtn"
+            class="btn dark"
+            type="button"
+        >
+            Save reviewed plan
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ======================================================
+     HOW IT WORKS
+====================================================== -->
+
+<section
+    id="how"
+    class="how"
+>
+
+    <div>
+
+        <p class="kicker">
+            02 / THE SYSTEM
+        </p>
+
+        <h2>
+            AI does the messy part.<br>
+            <em>Rules keep it reliable.</em>
+        </h2>
+
+        <p class="section-intro">
+            Co-ordina separates language understanding from
+            decision checks. That means the AI can interpret
+            messy conversations without being trusted to
+            silently change your event plan.
+        </p>
+
+    </div>
+
+
+    <div class="steps">
+
+        <div>
+
+            <span>01</span>
+
+            <div>
+                <b>Understand</b>
+
+                <p>
+                    A local open-weight model reads natural
+                    language and identifies people, tasks,
+                    deadlines and availability.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div>
+
+            <span>02</span>
+
+            <div>
+                <b>Structure</b>
+
+                <p>
+                    Co-ordina converts the model response into
+                    structured event information that can be
+                    reviewed before saving.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div>
+
+            <span>03</span>
+
+            <div>
+                <b>Protect</b>
+
+                <p>
+                    Deterministic rules check deadline collisions,
+                    availability conflicts and important
+                    unassigned tasks.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div>
+
+            <span>04</span>
+
+            <div>
+                <b>Human review</b>
+
+                <p>
+                    AI suggestions are not automatically trusted.
+                    The coordinator can approve, edit or reject
+                    extracted tasks.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ======================================================
+     MANIFESTO
+====================================================== -->
+
+<section class="manifesto">
+
+    <div>
+
+        <p class="kicker">
+            WHY CO-ORDINA
+        </p>
+
+        <h2>
+            Private by design.<br>
+            Inspectable by default.
+        </h2>
+
+    </div>
+
+
+    <div>
+
+        <p>
+            Event coordination often contains names,
+            schedules and private team conversations.
+            Co-ordina is designed around local inference,
+            so the central AI step can run on the organizer's
+            own machine instead of requiring those messages
+            to be sent to a closed API.
+        </p>
+
+        <p>
+            The architecture also keeps AI extraction separate
+            from deterministic conflict detection, making the
+            important decisions easier to inspect.
+        </p>
+
+    </div>
+
+
+    <div class="chips">
+
+        <span>OPEN-WEIGHT MODEL</span>
+        <span>LOCAL INFERENCE</span>
+        <span>HUMAN REVIEW</span>
+        <span>DETERMINISTIC RULES</span>
+        <span>NO API LOCK-IN</span>
+        <span>SWAPPABLE MODEL</span>
+
+    </div>
+
+</section>
+
+
+</main>
+
+
+<!-- ======================================================
+     FOOTER
+====================================================== -->
+
+<footer>
+
+    <span>
+        CO-ORDINA · HACKTOBERFEST 2026
+    </span>
+
+    <span>
+        Built for a real friend, not a generic user.
+    </span>
+
+</footer>
+
+
+<script src="/static/app.js"></script>
+
+</body>
+</html>
