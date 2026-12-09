@@ -4,8 +4,8 @@ services:
     runtime: docker
     region: singapore
     plan: free
-    dockerfilePath: ./Dockerfile
-    dockerContext: .
+    dockerfilePath: GymRevive/Dockerfile
+    dockerContext: GymRevive
     healthCheckPath: /health
     envVars:
       - key: APP_ENV
