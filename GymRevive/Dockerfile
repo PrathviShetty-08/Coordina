@@ -11,6 +11,7 @@ import tarfile
 with tarfile.open('/tmp/gymrevive-source.tar.xz', 'r:xz') as archive:
     archive.extractall('/app', filter='data')
 PY
+WORKDIR /app/GymRevive
 RUN python -m pip install --upgrade pip && \
     python -m pip install -r requirements.txt
 
