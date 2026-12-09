@@ -5,13 +5,19 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     PIP_NO_CACHE_DIR=1
 
 WORKDIR /app
-COPY gymrevive-source.tar.xz /tmp/gymrevive-source.tar.xz
-RUN python - <<'PY'
+COPY gymrevive.part01 /tmp/gymrevive.part01
+COPY gymrevive.part02 /tmp/gymrevive.part02
+COPY gymrevive.part03 /tmp/gymrevive.part03
+COPY gymrevive.part04 /tmp/gymrevive.part04
+COPY gymrevive.part05 /tmp/gymrevive.part05
+
+RUN cat /tmp/gymrevive.part01 /tmp/gymrevive.part02 /tmp/gymrevive.part03 /tmp/gymrevive.part04 /tmp/gymrevive.part05 > /tmp/gymrevive-prod.tar.xz && \
+    python - <<'PY'
 import tarfile
-with tarfile.open('/tmp/gymrevive-source.tar.xz', 'r:xz') as archive:
+with tarfile.open('/tmp/gymrevive-prod.tar.xz', 'r:xz') as archive:
     archive.extractall('/app', filter='data')
 PY
-WORKDIR /app/GymRevive
+
 RUN python -m pip install --upgrade pip && \
     python -m pip install -r requirements.txt
 
